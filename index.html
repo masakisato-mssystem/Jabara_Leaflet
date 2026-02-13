@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japandi Panorama 5 Variations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: "Helvetica Neue", "Hiragino Kaku Gothic ProN", Arial, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col items-center py-12 px-4">
+
+    <h1 class="text-3xl md:text-4xl font-light tracking-widest mb-10 text-center text-gray-700">
+        Japandi Panorama<br>
+        <span class="text-lg text-gray-500 mt-2 block tracking-normal">5 Variations - White Center Edition</span>
+    </h1>
+
+    <div class="w-full max-w-4xl space-y-8">
+
+        <!-- Pattern A -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 pb-4 border-b border-gray-100 gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-[#2E86C1]">Pattern A: "Mist"</h2>
+                    <p class="text-sm text-gray-500 mt-1">上部の青から急速に白へ。中央の余白が際立つ幻想的なデザイン。</p>
+                </div>
+                <button onclick="downloadSVG('svgA', 'Pattern_A_Mist.svg')" class="bg-gray-800 hover:bg-gray-700 text-white text-xs px-4 py-2 rounded transition-colors shadow-sm flex items-center gap-2 whitespace-nowrap">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    SVG ダウンロード
+                </button>
+            </div>
+            <div class="border border-gray-100 rounded overflow-hidden">
+                <svg id="svgA" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 210" class="w-full h-auto block">
+                    <defs>
+                        <linearGradient id="skyA" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#AED6F1;stop-opacity:1" />
+                            <!-- 35%の時点で完全に白にする -->
+                            <stop offset="35%" style="stop-color:#FFFFFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="592" height="210" fill="url(#skyA)" />
+                    <!-- 半透明の重なり: 彩度を上げたグリーン -->
+                    <path d="M0,160 C150,150 300,180 592,155 V210 H0 Z" fill="#A9DFBF" fill-opacity="0.7" />
+                    <path d="M0,180 C200,170 400,190 592,175 V210 H0 Z" fill="#52BE80" fill-opacity="0.6" />
+                    <path d="M0,195 C100,185 300,205 592,190 V210 H0 Z" fill="#1E8449" fill-opacity="0.5" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Pattern B -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 pb-4 border-b border-gray-100 gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-[#2E86C1]">Pattern B: "Rhythm"</h2>
+                    <p class="text-sm text-gray-500 mt-1">爽やかな空とリズミカルな丘。中央の白が開放感を演出。</p>
+                </div>
+                <button onclick="downloadSVG('svgB', 'Pattern_B_Rhythm.svg')" class="bg-gray-800 hover:bg-gray-700 text-white text-xs px-4 py-2 rounded transition-colors shadow-sm flex items-center gap-2 whitespace-nowrap">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    SVG ダウンロード
+                </button>
+            </div>
+            <div class="border border-gray-100 rounded overflow-hidden">
+                <svg id="svgB" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 210" class="w-full h-auto block">
+                    <defs>
+                        <linearGradient id="skyB" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#85C1E9;stop-opacity:1" />
+                            <!-- 35%で白へ -->
+                            <stop offset="35%" style="stop-color:#FFFFFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="592" height="210" fill="url(#skyB)" />
+                    <!-- 少しうねりのある曲線: ライム〜フレッシュグリーン -->
+                    <path d="M0,170 Q148,150 296,170 T592,160 V210 H0 Z" fill="#D4EFDF" />
+                    <path d="M0,185 Q148,195 296,180 T592,185 V210 H0 Z" fill="#ABEBC6" />
+                    <path d="M0,200 Q148,190 296,205 T592,195 V210 H0 Z" fill="#58D68D" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Pattern C -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 pb-4 border-b border-gray-100 gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-[#2E86C1]">Pattern C: "Deep Forest"</h2>
+                    <p class="text-sm text-gray-500 mt-1">深い森の上、広々とした白い空間が広がる構成。</p>
+                </div>
+                <button onclick="downloadSVG('svgC', 'Pattern_C_DeepForest.svg')" class="bg-gray-800 hover:bg-gray-700 text-white text-xs px-4 py-2 rounded transition-colors shadow-sm flex items-center gap-2 whitespace-nowrap">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    SVG ダウンロード
+                </button>
+            </div>
+            <div class="border border-gray-100 rounded overflow-hidden">
+                <svg id="svgC" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 210" class="w-full h-auto block">
+                    <defs>
+                        <linearGradient id="skyC" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#D6EAF8;stop-opacity:1" />
+                            <!-- 35%で白へ -->
+                            <stop offset="35%" style="stop-color:#FFFFFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="592" height="210" fill="url(#skyC)" />
+                    <!-- 4層構造: 段階的なグリーン -->
+                    <path d="M0,150 C200,140 400,160 592,145 V210 H0 Z" fill="#E8F8F5" />
+                    <path d="M0,165 C150,175 450,155 592,170 V210 H0 Z" fill="#A2D9CE" />
+                    <path d="M0,185 C250,175 350,195 592,180 V210 H0 Z" fill="#73C6B6" />
+                    <path d="M0,200 C100,195 500,205 592,195 V210 H0 Z" fill="#16A085" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Pattern D -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 pb-4 border-b border-gray-100 gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-[#2E86C1]">Pattern D: "Morning Sun"</h2>
+                    <p class="text-sm text-gray-500 mt-1">日差しの明るさと、中央の抜け感が心地よい草原。</p>
+                </div>
+                <button onclick="downloadSVG('svgD', 'Pattern_D_Warmth.svg')" class="bg-gray-800 hover:bg-gray-700 text-white text-xs px-4 py-2 rounded transition-colors shadow-sm flex items-center gap-2 whitespace-nowrap">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    SVG ダウンロード
+                </button>
+            </div>
+            <div class="border border-gray-100 rounded overflow-hidden">
+                <svg id="svgD" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 210" class="w-full h-auto block">
+                    <defs>
+                        <linearGradient id="skyD" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#81D4FA;stop-opacity:1" />
+                            <!-- 35%で白へ -->
+                            <stop offset="35%" style="stop-color:#FFFFFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="592" height="210" fill="url(#skyD)" />
+                    <!-- 黄緑系で明るく -->
+                    <path d="M0,175 C100,165 200,185 296,170 C392,155 492,165 592,160 V210 H0 Z" fill="#DCEDC8" />
+                    <path d="M0,190 C80,180 180,200 296,185 C420,170 500,195 592,180 V210 H0 Z" fill="#AED581" />
+                    <path d="M0,210 C120,195 220,205 350,195 C450,185 520,210 592,200 V210 H0 Z" fill="#7CB342" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Pattern E -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 pb-4 border-b border-gray-100 gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-[#2E86C1]">Pattern E: "Horizon"</h2>
+                    <p class="text-sm text-gray-500 mt-1">空と大地の境界が際立つ、最もシンプルで明るい構成。</p>
+                </div>
+                <button onclick="downloadSVG('svgE', 'Pattern_E_Minimal.svg')" class="bg-gray-800 hover:bg-gray-700 text-white text-xs px-4 py-2 rounded transition-colors shadow-sm flex items-center gap-2 whitespace-nowrap">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    SVG ダウンロード
+                </button>
+            </div>
+            <div class="border border-gray-100 rounded overflow-hidden">
+                <svg id="svgE" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 210" class="w-full h-auto block">
+                    <defs>
+                        <linearGradient id="skyE" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#85C1E9;stop-opacity:1" />
+                            <!-- 35%で白へ -->
+                            <stop offset="35%" style="stop-color:#FFFFFF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="592" height="210" fill="url(#skyE)" />
+                    <!-- ほぼ水平に近い緩やかなライン: 落ち着いたブルーグリーン -->
+                    <path d="M0,180 C200,178 400,182 592,180 V210 H0 Z" fill="#D1F2EB" />
+                    <path d="M0,195 C150,192 450,198 592,195 V210 H0 Z" fill="#76D7C4" />
+                    <path d="M0,205 C300,203 500,207 592,205 V210 H0 Z" fill="#1ABC9C" />
+                </svg>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function downloadSVG(svgId, fileName) {
+            const svg = document.getElementById(svgId);
+            const serializer = new XMLSerializer();
+            let source = serializer.serializeToString(svg);
+
+            // Add namespaces if missing (standard procedure for independent SVGs)
+            if(!source.match(/^<svg[^>]+xmlns="http\:\/\/www\.w3\.org\/2000\/svg"/)){
+                source = source.replace(/^<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
+            }
+            if(!source.match(/^<svg[^>]+"http\:\/\/www\.w3\.org\/1999\/xlink"/)){
+                source = source.replace(/^<svg/, '<svg xmlns:xlink="http://www.w3.org/1999/xlink"');
+            }
+
+            source = '<?xml version="1.0" standalone="no"?>\r\n' + source;
+            const url = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(source);
+            
+            const downloadLink = document.createElement("a");
+            downloadLink.href = url;
+            downloadLink.download = fileName;
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+        }
+    </script>
+
+</body>
+</html>
